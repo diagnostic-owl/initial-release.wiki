@@ -1,6 +1,8 @@
+
 # Introduction
 This architecture holds for both the prototype and finished product.  In the prototype, we use a smart phone while the finished product uses a Raspberry Pi.
 # System
+![overall system](https://github.com/diagnostic-owl/initial-release/blob/main/images/system1.png)
 The prototype implementation uses the Android phone and is a very basic implementation.  The final implementation uses the Pi.
 ## Board
 1. Android Phone
@@ -22,6 +24,7 @@ The following functionality will be addressed in the future.
     • PC based storage, analysis and management capability:  This will allow the <something> system to be slaved to a PC based system for further processing, reporting and printing.
     • Analytics on cloud (analyze data stored in cloud).
 # Sub-systems
+![Sub Systems](https://github.com/diagnostic-owl/initial-release/blob/main/images/sub1-arch1.png)
 ## Front end GUI
 Controls the functionality.  It allows for configuration, setup, starting and ending the whole process.  It exists ONLY if a smart phone is there.
 Disabled in the main release by default.
